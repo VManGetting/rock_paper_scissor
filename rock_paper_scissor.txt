@@ -1,0 +1,38 @@
+/*
+Write a function that randomly returns rock paper scissor
+Create a new function named getComputerChoice
+  write code to randomly return on of the following string values rock paper scissor
+    Consider using the Math.random method
+Create a function that takes a user choice and returns it
+  Create a new function named getHumanChoice
+    Function should return of one of the valid choices depending on what the user input is
+      use the prompt method to get the users input
+Game will keep track of the players score.  Write a variable to keep track of the score
+  Create two new variables humanScore and computerScore in the global scope
+    Initialize with the value 0
+Game should be played round by round.  Write a function that takes the human and computer choices as arguments
+  Plays a single round, increments the round winners score and logs a winner announcement
+    Create a new function named playRound
+      Define two parameters humanChoice and computerChoice to take the human and computer choices as arguments
+      Make humanChoice parameter case insensitive
+      Console.log a string value for round winners
+    Increment humanScore or computerScore variable based off the round winner
+
+example
+function playRound(humanChoice, computerChoice) {
+  // your code here!
+}
+
+const humanSelection = getHumanChoice();
+const computerSelection = getComputerChoice();
+
+playRound(humanSelection, computerSelection);
+
+The game will play 5 rounds by writing a funciton named playGame that calls playRound to play 5 rounds.
+Create a new function named playGame  Move playRound function and score variables to be declared inside playGame function
+Play 5 rounds by calling playRound 5 times
+
+
+
+
+*/
